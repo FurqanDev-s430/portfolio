@@ -934,10 +934,16 @@
                 >Download CV ↓</a
               >
             </div>
-            <div class="social-links">
-              <a href="https://github.com/funqandev" target="_blank">GitHub ↗</a>
-              <a href="https://www.tiktok.com/@suufishaaman" target="_blank"> TikTok ↗</a>
-              <a href="https://t.me/orokooo430" target="_blank">Telegram ↗ </a>
+            <div class="hero-socials">
+              <a href="https://github.com/FurqanDev-s430" target="_blank" rel="noopener"
+                >GitHub ↗</a
+              ><a href="https://tiktok.com/@suufishaaman" target="_blank" rel="noopener"
+                >TikTok ↗</a
+              ><a href="https://t.me/orokooo430" target="_blank" rel="noopener"
+                >Telegram ↗</a
+
+              >
+            </div>
           </div>
           <div class="hero-visual reveal">
             <div class="visual-orbit orbit-one"></div>
@@ -1224,7 +1230,7 @@
                 <a
                   class="contact-link"
                   data-contact="email"
-                  href="mailto:your-email@example.com"
+                  href="mailto:sufiyanhasen12@gmail.com"
                   >✉
                   <span data-contact-label="email"
                     >sufiyanhasen12@gmail.com</span
@@ -1233,25 +1239,18 @@
                 <a
                   class="contact-link"
                   data-contact="phone"
-                  href="tel:+251900000000"
+                  href="tel:+251908667768"
                   >☎ <span data-contact-label="phone">+251 908667768</span></a
                 >
                 <a
                   class="contact-link"
                   data-social="telegram"
-                  href="https://t.me/orokooo430"
+                  href="https://t.me/@orokooo430"
                   target="_blank"
                   rel="noopener noreferrer"
                   >↗ Telegram</a
                 >
-                <a
-                  class="contact-link"
-                  data-social="tiktok"
-                  href="https://www.tiktok.com/@suufishaaman"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >↗ TikTok</a
-                >
+                
                 <a
                   class="contact-link"
                   data-social="github"
@@ -1276,6 +1275,14 @@
                   rel="noopener noreferrer"
                   >↗ Instagram</a
                 >
+                <a
+                  class="contact-link"
+                  data-social="tiktok"
+                  href="https://www.tiktok.com/@suufishaaman"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >↗ TikTok</a>
+                
               </div>
             </div>
             <form class="contact-form" id="contactForm">
@@ -1323,6 +1330,7 @@
       </div>
     </footer>
     <script>
+    
       const menuToggle = document.getElementById("menuToggle");
       const navLinks = document.getElementById("navLinks");
       menuToggle.addEventListener("click", () => {
@@ -1379,6 +1387,7 @@
         .querySelectorAll(".reveal")
         .forEach((el) => revealObserver.observe(el));
 
+      
       const sectionObserver = new IntersectionObserver(
         (entries) =>
           entries.forEach((entry) => {
@@ -1401,20 +1410,19 @@
       
       const CONTACT_INFO = {
         email: "sufiyanhasen12@gmail.com",
-        phone: "+251908667768", // Use international format
+        phone: "+251908667768", 
         socials: {
-          telegram: "https://t.me/@orokooo430",
-          github: "https://github.com/FurqanDev-s430",
+          telegram: "https://t.me/orokooo430",
           tiktok: "https://www.tiktok.com/@suufishaaman",
+          github: "https://github.com/FurqanDev-s430",
           facebook: "https://www.facebook.com/sufiyan.dev430",
-          instagram: "https://www.instagram.com/@sufiyan.hasen/",
-         // x: "https://x.com/yourusername",
-          
+          instagram: "https://www.instagram.com/sufiyan.hasen/",
         },
       };
 
-      const emailLink = document.querySelector('[data-contact="email"]');
-      const phoneLink = document.querySelector('[data-contact="phone"]');
+      
+      const emailLink = document.querySelector('[data-contact="sufiyanhasen12@gmail.com"]');
+      const phoneLink = document.querySelector('[data-contact="+251908667768"]');
 
       if (emailLink) {
         emailLink.href = `mailto:${CONTACT_INFO.email}`;
@@ -1434,7 +1442,6 @@
         else link.hidden = true;
       });
 
-      // Send messages from the form to your email through FormSubmit.
       const contactForm = document.getElementById("contactForm");
       const formStatus = document.getElementById("formStatus");
       const sendButton = document.getElementById("sendMessageButton");
